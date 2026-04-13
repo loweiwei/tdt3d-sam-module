@@ -1,0 +1,43 @@
+{
+  "submit_response": {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+      "task_uuid": "4e02ca36-1467-4ff3-a8ba-5affdefc33d9"
+    }
+  },
+  "result_response": {
+    "code": 0,
+    "msg": "ok",
+    "data": {
+      "error": null,
+      "result": {
+        "objects": [
+          {
+            "bbox": [
+              913.332763671875,
+              3.5567355155944824,
+              1258.145263671875,
+              357.41064453125
+            ],
+            "category": "window",
+            "score": 0.5347630977630615
+          },
+          {
+            "bbox": [
+              150.20733642578125,
+              3.856487274169922,
+              531.3212890625,
+              369.8541259765625
+            ],
+            "category": "window",
+            "score": 0.4843890368938446
+          }
+        ]
+      },
+      "session_id": "dc8d312ca9f044c3a8a6349d36245325",
+      "status": "success",
+      "uuid": "4e02ca36-1467-4ff3-a8ba-5affdefc33d9"
+    }
+  }
+}

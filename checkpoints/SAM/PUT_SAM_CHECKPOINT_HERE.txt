@@ -1,0 +1,11 @@
+Put your SAM checkpoint file in this folder.
+
+Recommended filename:
+- sam_vit_h_4b8939.pth
+
+Expected path:
+- checkpoints/SAM/sam_vit_h_4b8939.pth
+
+Notes:
+- Do NOT commit large checkpoint files to GitHub.
+- Keep this folder structure so example scripts work without path changes.

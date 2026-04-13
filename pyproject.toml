@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tdt3d-sam-module"
+version = "0.1.0"
+description = "Standalone SAM refinement module for 2D perception and 2D-to-3D pipelines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "matplotlib",
+    "torch",
+    "torchvision",
+]
+
+[tool.setuptools.packages.find]
+include = ["sam_module*"]
